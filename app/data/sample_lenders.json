@@ -1,0 +1,23 @@
+[
+  {
+    "lender_id": "LND001",
+    "name": "Wells Fargo Commercial Lending",
+    "lender_type": "Bank",
+    "country": "USA",
+    "active": true
+  },
+  {
+    "lender_id": "LND002",
+    "name": "Blackstone Real Estate Debt Strategies",
+    "lender_type": "Private Equity",
+    "country": "USA",
+    "active": true
+  },
+  {
+    "lender_id": "LND003",
+    "name": "JP Morgan Commercial Mortgage",
+    "lender_type": "Bank",
+    "country": "USA",
+    "active": true
+  }
+]

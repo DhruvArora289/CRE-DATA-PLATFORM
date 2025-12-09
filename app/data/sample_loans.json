@@ -1,0 +1,44 @@
+[
+  {
+    "loan_id": "LN1001",
+    "lender_id": "LND001",
+    "borrower_name": "Sunrise Properties LLC",
+    "loan_amount": 25000000,
+    "interest_rate": 5.4,
+    "loan_term_months": 120,
+    "property_type": "Multifamily",
+    "property_city": "Austin",
+    "property_state": "TX",
+    "origination_date": "2023-04-15",
+    "maturity_date": "2033-04-15",
+    "status": "active"
+  },
+  {
+    "loan_id": "LN1002",
+    "lender_id": "LND002",
+    "borrower_name": "Prime Retail Group",
+    "loan_amount": 48000000,
+    "interest_rate": 6.1,
+    "loan_term_months": 96,
+    "property_type": "Retail",
+    "property_city": "Phoenix",
+    "property_state": "AZ",
+    "origination_date": "2022-01-01",
+    "maturity_date": "2030-01-01",
+    "status": "active"
+  },
+  {
+    "loan_id": "LN1003",
+    "lender_id": "LND003",
+    "borrower_name": "GreenTech Industrial Holdings",
+    "loan_amount": 33000000,
+    "interest_rate": 5.9,
+    "loan_term_months": 84,
+    "property_type": "Industrial",
+    "property_city": "Columbus",
+    "property_state": "OH",
+    "origination_date": "2021-09-12",
+    "maturity_date": "2028-09-12",
+    "status": "matured"
+  }
+]
